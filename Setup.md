@@ -1,5 +1,3 @@
-# Digital Dipole
-
 ## Setup
 ### Prerequisites:
 - `miniconda3` (should have from _Wedge of Django_)
