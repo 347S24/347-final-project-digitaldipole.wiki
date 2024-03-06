@@ -14,6 +14,7 @@
     - from the command line: `git checkout -b <branch name>`
     - Once you are satisfied with your branch and wish to push some changes:
         - `git add .`
+        - _**!IMPORTANT!**_ run `pre-commit` before committing. If there are any failures, just rerun `git add .`. Then you are fine to proceed.
         - `git commit -m "<summary of changes, etc.>"`
         - `git checkout main`
         - `git merge <branch name>`
