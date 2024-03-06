@@ -1,0 +1,16 @@
+* [CC-Django environment settings](https://cookiecutter-django.readthedocs.io/en/latest/settings.html#settings)
+* [direnv](https://direnv.net)
+* [Digital Ocean | App-Platform](https://docs.digitalocean.com/developer-center/deploy-a-django-app-on-app-platform/)
+* [Webpack](https://webpack.js.org)
+
+#### Style/UI
+* [React Bootstrap](https://react-bootstrap.netlify.app)
+* [FontAwesome | Icons](https://fontawesome.com) (I have an account)
+* [Aceternity](https://ui.aceternity.com/components)
+* [Interactive Animated Icons (extension of fontawesome)](https://l-lin.github.io/font-awesome-animation/)
+* [Nerd Fonts](https://www.nerdfonts.com)
+
+#### Markup
+* [MATHJAX - better than MathML?](https://www.mathjax.org)
+* [HTML Symbols/Entities/Character Codes](https://www.toptal.com/designers/htmlarrows/)
+
