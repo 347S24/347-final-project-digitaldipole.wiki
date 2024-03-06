@@ -1,6 +1,5 @@
-# \~Wiki\~  
+# Setup 
 
-## Setup
 ### Prerequisites:
 - ~`miniconda3` (should have from _Wedge of Django_)~
 - Python 3.11.8
