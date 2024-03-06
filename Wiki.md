@@ -33,12 +33,15 @@
 ### The actual big moment
 1. `python manage.py runserver` and `cmd`/`ctrl` click address of the dev server.
 1. You should land on this page or something like it:
+<p align="center">
 <img width="729" alt="initial_launch" src="https://github.com/347S24/347-final-project-digitaldipole/assets/137964366/e10b65c9-7889-43bb-ae08-c7846ccc3df8">
+</p>
 
 
 ## Quotidian Preliminaries
 1. launch your venv: <br>
 `source chemenv/bin/activate`<br>
-if that causes your shell to yell, check you're in the right directory
 1. run the server: <br>
 `python manage.py runserver`
+1. Spin up mailpit<br>
+`./mailpit`
