@@ -1,47 +1,24 @@
-# Setup 
+### Prerequisites
+1. Python 3.11.8 
+    - I'm using this version globally for now, you could use `asdf` or another version manager to specify which python to use for this project if you do not wish to use 3.11.8 globally
+1. You may want to be in WSL, or in a linux distro if you've got one
 
-### Prerequisites:
-- ~`miniconda3` (should have from _Wedge of Django_)~
-- Python 3.11.8
-- [pgadmin4](https://www.pgadmin.org)
-- `pipx`
-- `npx`
-- `npm`
+## Getting it up and running
 
-## _Aside:_ Git & Git best practices:
-- **work on features in separate branches**
-    - from the command line: `git checkout -b <branch name>`
-    - Once you are satisfied with your branch and wish to push some changes:
-        - `git add .`
-        - _**!IMPORTANT!**_ run `pre-commit` before committing. If there are any failures, just rerun `git add .`. Then you are fine to proceed.
-        - `git commit -m "<summary of changes, etc.>"`
-        - `git checkout main`
-        - `git merge <branch name>`
-        - `git push`
+1. Clone the repository to your machine the usual way
+    - there is a preconfigured environment, `chemenv` in the root, which you can activate with `source chemenv/bin/activate` if run from the root
+1. `cd` to dipole/frontend, then:
+    - run `npm install` 
+    - run `npm run autobuild` to update the built files anytime you change frontend files.
+1. Install even more requirements
+    - `cd` back into the root
+    - run `pip install -r requirements/local.txt`
+1. you'll need to create the database
+    - run `createdb dipole` to create the database
+    - if you don't have peer authentication, i.e., postgres doesn't use your default OS credentials as user/pw, you likely need to manually specify the user & password
+1. Do all the django-y things
+    - run `./manage.py makemigrations`
+    - then `./manage.py migrate`
+1. Try running the backend
+    - run `./manage.py runserver`
 
-## Getting started
-1. Clone the repository into a directory of your choosing
-1. Activate the venv with: `source chemenv/bin/activate`
-1. Add the following lines to your .bashrc file: <br>
-`export DIPOLE_HOME="<absolute path to your local clone's directory>"` <br>
-`export DJANGO_READ_DOT_ENV_FILE=True`
-1. In pgadmin4, create a new role/login with name `DipoleDev`, give it a password you won't forget, and then grant it every possible permission
-1. In your clone's folder, run: `createdb --username=DipoleDev digitaldipole`
-### The big moment?
-1. Run: <br>`python manage.py makemigrations`<br>`python manage.py migrate`
-- If you have zero warnings/errors of any kind, things should be okay 🙇‍♂️
-### The actual big moment
-1. `python manage.py runserver` and `cmd`/`ctrl` click address of the dev server.
-1. You should land on this page or something like it:
-<p align="center">
-<img width="729" alt="initial_launch" src="https://github.com/347S24/347-final-project-digitaldipole/assets/137964366/e10b65c9-7889-43bb-ae08-c7846ccc3df8">
-</p>
-
-
-## Quotidian Preliminaries
-1. launch your venv: <br>
-`source chemenv/bin/activate`<br>
-1. run the server: <br>
-`python manage.py runserver`
-1. Spin up mailpit<br>
-`./mailpit`
