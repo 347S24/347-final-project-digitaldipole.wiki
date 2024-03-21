@@ -1,6 +1,8 @@
 ### What's mailpit?
 Good question. [Let them explain it?](https://mailpit.axllent.org)
 
+_Note_: Needs further configuring
+
 ### What does this mean for me?
 Nothing I guess, but if you want to test the mail server functionality, you'll need to get the binary into your clone and then follow these steps:
 
