@@ -3,6 +3,8 @@ Good question. [Let them explain it?](https://mailpit.axllent.org)
 
 _Note_: Needs further configuring
 
+Once you've followed the steps below and can see the page, you can test that it's (sort of) working with: `./mailpit sendmail < email.txt`
+
 ### What does this mean for me?
 Nothing I guess, but if you want to test the mail server functionality, you'll need to get the binary into your clone and then follow these steps:
 
