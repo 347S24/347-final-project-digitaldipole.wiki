@@ -5,6 +5,7 @@
 
 #### Style/UI
 * [React Bootstrap](https://react-bootstrap.netlify.app)
+  * [Navbar](https://react-bootstrap.netlify.app/docs/components/navbar)
   * [Modals](https://react-bootstrap.netlify.app/docs/components/modal)
     * [+Static Backdrop](https://react-bootstrap.netlify.app/docs/components/modal#static-backdrop)
     * [+Autofocus](https://react-bootstrap.netlify.app/docs/components/modal#focus-on-specific-element)
