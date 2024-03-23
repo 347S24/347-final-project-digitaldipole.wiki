@@ -7,6 +7,7 @@
 * [React Bootstrap](https://react-bootstrap.netlify.app)
   * [Modals](https://react-bootstrap.netlify.app/docs/components/modal)
     * [+Static Backdrop](https://react-bootstrap.netlify.app/docs/components/modal#static-backdrop)
+    * [Vertical Centered](https://react-bootstrap.netlify.app/docs/components/modal#vertically-centered)
   * [Card w/ Nav](https://react-bootstrap.netlify.app/docs/components/cards#navigation)
   * [Drop Down w/ custom auto-close](https://react-bootstrap.netlify.app/docs/components/dropdowns#autoclose)
   * [Filterable Drop Down](https://react-bootstrap.netlify.app/docs/components/dropdowns#autoclose)
