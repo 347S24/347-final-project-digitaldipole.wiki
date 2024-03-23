@@ -6,6 +6,7 @@
 #### Style/UI
 * [React Bootstrap](https://react-bootstrap.netlify.app)
   * [Navbar](https://react-bootstrap.netlify.app/docs/components/navbar)
+    * [Responsiveness](https://react-bootstrap.netlify.app/docs/components/navbar#responsive-behaviors)
     * [Nav Forms](https://react-bootstrap.netlify.app/docs/components/navbar#forms)
     * [Nav Positioning](https://react-bootstrap.netlify.app/docs/components/navbar#placement)
   * [Modals](https://react-bootstrap.netlify.app/docs/components/modal)
