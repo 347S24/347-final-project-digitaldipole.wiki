@@ -8,6 +8,7 @@
   * [Card w/ Nav](https://react-bootstrap.netlify.app/docs/components/cards#navigation)
   * [Drop Down w/ custom auto-close](https://react-bootstrap.netlify.app/docs/components/dropdowns#autoclose)
   * [Filterable Drop Down](https://react-bootstrap.netlify.app/docs/components/dropdowns#autoclose)
+  * [Actionable List Items](https://react-bootstrap.netlify.app/docs/components/list-group#actionable-items)
 * [FontAwesome | Icons](https://fontawesome.com) (I have an account)
 * [Aceternity](https://ui.aceternity.com/components)
 * [Interactive Animated Icons (extension of fontawesome)](https://l-lin.github.io/font-awesome-animation/)
