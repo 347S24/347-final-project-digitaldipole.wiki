@@ -9,6 +9,7 @@
     * [+Static Backdrop](https://react-bootstrap.netlify.app/docs/components/modal#static-backdrop)
     * [+Autofocus](https://react-bootstrap.netlify.app/docs/components/modal#focus-on-specific-element)
     * [Vertical Centered](https://react-bootstrap.netlify.app/docs/components/modal#vertically-centered)
+    * [Custom widths](https://react-bootstrap.netlify.app/docs/components/modal#focus-on-specific-element)
   * [Card w/ Nav](https://react-bootstrap.netlify.app/docs/components/cards#navigation)
   * [Drop Down w/ custom auto-close](https://react-bootstrap.netlify.app/docs/components/dropdowns#autoclose)
   * [Filterable Drop Down](https://react-bootstrap.netlify.app/docs/components/dropdowns#autoclose)
