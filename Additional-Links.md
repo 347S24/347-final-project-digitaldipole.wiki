@@ -5,6 +5,7 @@
 
 #### Style/UI
 * [React Bootstrap](https://react-bootstrap.netlify.app)
+  * [Card w/ Nav](https://react-bootstrap.netlify.app/docs/components/cards#navigation)
 * [FontAwesome | Icons](https://fontawesome.com) (I have an account)
 * [Aceternity](https://ui.aceternity.com/components)
 * [Interactive Animated Icons (extension of fontawesome)](https://l-lin.github.io/font-awesome-animation/)
