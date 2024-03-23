@@ -10,6 +10,7 @@
     * [Nav Forms](https://react-bootstrap.netlify.app/docs/components/navbar#forms)
     * [Nav Positioning](https://react-bootstrap.netlify.app/docs/components/navbar#placement)
     * [+OffCanvas](https://react-bootstrap.netlify.app/docs/components/navbar#responsive-behaviors)
+  * [Nav Components](https://react-bootstrap.netlify.app/docs/components/navs/)
   * [Modals](https://react-bootstrap.netlify.app/docs/components/modal)
     * [+Static Backdrop](https://react-bootstrap.netlify.app/docs/components/modal#static-backdrop)
     * [+Autofocus](https://react-bootstrap.netlify.app/docs/components/modal#focus-on-specific-element)
