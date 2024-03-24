@@ -9,7 +9,10 @@
     * [+OffCanvas](https://react-bootstrap.netlify.app/docs/components/navbar#responsive-behaviors)
   * [Nav Components](https://react-bootstrap.netlify.app/docs/components/navs/)
   * [OffCanvas](https://react-bootstrap.netlify.app/docs/components/offcanvas#examples)
-  * [Placeholders](https://react-bootstrap.netlify.app/docs/components/placeholder)
+  * Indicating Loading
+    * [Placeholders](https://react-bootstrap.netlify.app/docs/components/placeholder)
+    * [Progress Bars](https://react-bootstrap.netlify.app/docs/components/progress)
+    * [Spinners](https://react-bootstrap.netlify.app/docs/components/spinners)
   * [Modals](https://react-bootstrap.netlify.app/docs/components/modal)
     * [+Static Backdrop](https://react-bootstrap.netlify.app/docs/components/modal#static-backdrop)
     * [+Autofocus](https://react-bootstrap.netlify.app/docs/components/modal#focus-on-specific-element)
