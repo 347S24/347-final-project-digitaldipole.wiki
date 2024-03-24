@@ -29,6 +29,9 @@
 * [Progress Bars](https://react-bootstrap.netlify.app/docs/components/progress)
 * [Spinners](https://react-bootstrap.netlify.app/docs/components/spinners)
 
+##### Animations
+* [Transitions](https://react-bootstrap.netlify.app/docs/utilities/transitions)
+
 #### Markup
 * [MATHJAX - better than MathML?](https://www.mathjax.org)
 * [HTML Symbols/Entities/Character Codes](https://www.toptal.com/designers/htmlarrows/)
