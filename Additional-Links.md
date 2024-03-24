@@ -1,6 +1,7 @@
 #### Style/UI
 * [React Bootstrap](https://react-bootstrap.netlify.app)
-  * [Overlays, e.g., Tooltips and Popovers](https://react-bootstrap.netlify.app/docs/components/overlays#customizing-overlay-rendering)
+  * [Overlays, e.g., Tooltips](https://react-bootstrap.netlify.app/docs/components/overlays#customizing-overlay-rendering)
+    * [Popovers](https://react-bootstrap.netlify.app/docs/components/overlays#popovers)
   * [Navbar](https://react-bootstrap.netlify.app/docs/components/navbar)
     * [Responsiveness](https://react-bootstrap.netlify.app/docs/components/navbar#responsive-behaviors)
     * [Nav Forms](https://react-bootstrap.netlify.app/docs/components/navbar#forms)
