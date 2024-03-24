@@ -1,8 +1,3 @@
-* [CC-Django environment settings](https://cookiecutter-django.readthedocs.io/en/latest/settings.html#settings)
-* [direnv](https://direnv.net)
-* [Digital Ocean | App-Platform](https://docs.digitalocean.com/developer-center/deploy-a-django-app-on-app-platform/)
-* [Webpack](https://webpack.js.org)
-
 #### Style/UI
 * [React Bootstrap](https://react-bootstrap.netlify.app)
   * [Overlays, e.g., Tooltips and Popovers](https://react-bootstrap.netlify.app/docs/components/overlays#customizing-overlay-rendering)
@@ -31,3 +26,8 @@
 * [MATHJAX - better than MathML?](https://www.mathjax.org)
 * [HTML Symbols/Entities/Character Codes](https://www.toptal.com/designers/htmlarrows/)
 
+#### General Project 
+* [CC-Django environment settings](https://cookiecutter-django.readthedocs.io/en/latest/settings.html#settings)
+* [direnv](https://direnv.net)
+* [Digital Ocean | App-Platform](https://docs.digitalocean.com/developer-center/deploy-a-django-app-on-app-platform/)
+* [Webpack](https://webpack.js.org)
