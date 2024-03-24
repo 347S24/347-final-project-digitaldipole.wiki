@@ -9,10 +9,6 @@
     * [+OffCanvas](https://react-bootstrap.netlify.app/docs/components/navbar#responsive-behaviors)
   * [Nav Components](https://react-bootstrap.netlify.app/docs/components/navs/)
   * [OffCanvas](https://react-bootstrap.netlify.app/docs/components/offcanvas#examples)
-  * Indicating Loading
-    * [Placeholders](https://react-bootstrap.netlify.app/docs/components/placeholder)
-    * [Progress Bars](https://react-bootstrap.netlify.app/docs/components/progress)
-    * [Spinners](https://react-bootstrap.netlify.app/docs/components/spinners)
   * [Modals](https://react-bootstrap.netlify.app/docs/components/modal)
     * [+Static Backdrop](https://react-bootstrap.netlify.app/docs/components/modal#static-backdrop)
     * [+Autofocus](https://react-bootstrap.netlify.app/docs/components/modal#focus-on-specific-element)
@@ -26,6 +22,11 @@
 * [Aceternity](https://ui.aceternity.com/components)
 * [Interactive Animated Icons (extension of fontawesome)](https://l-lin.github.io/font-awesome-animation/)
 * [Nerd Fonts](https://www.nerdfonts.com)
+
+##### Indicating Loading
+* [Placeholders](https://react-bootstrap.netlify.app/docs/components/placeholder)
+* [Progress Bars](https://react-bootstrap.netlify.app/docs/components/progress)
+* [Spinners](https://react-bootstrap.netlify.app/docs/components/spinners)
 
 #### Markup
 * [MATHJAX - better than MathML?](https://www.mathjax.org)
