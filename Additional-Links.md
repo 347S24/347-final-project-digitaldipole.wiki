@@ -44,3 +44,8 @@
 * [direnv](https://direnv.net)
 * [Digital Ocean | App-Platform](https://docs.digitalocean.com/developer-center/deploy-a-django-app-on-app-platform/)
 * [Webpack](https://webpack.js.org)
+
+## Libraries
+* [Numpy](https://numpy.org/)
+* [Matplotlib](https://matplotlib.org)
+* Better yet, [Seaborn](https://seaborn.pydata.org) or [Plotly](https://plotly.com/python/) or [Bokeh](https://docs.bokeh.org/en/latest/)
