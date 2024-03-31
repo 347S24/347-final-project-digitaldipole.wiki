@@ -1,5 +1,7 @@
 This [library](https://github.com/bjodah/chempy) will likely be the most useful across the entire project.
 
+Below is the quick setup + sample code useful for this project. See the full [API docs](https://bjodah.github.io/chempy/latest/index.html) for an exhaustive list of features. 
+
 ## Installation
 * Run:
 ```
@@ -107,5 +109,39 @@ ValueError: Unable to convert between units of "1/M" and "dimensionless"
 >>> from chempy.units import to_unitless, default_units as u
 >>> to_unitless(r.param, 1/u.minute)
 0.006
+```
+
+## Equilibria
+For example, predicting pH of bicarbonate solution with pKa and pKw:
+
+```
+>>> from collections import defaultdict
+>>> from chempy.equilibria import EqSystem
+>>> eqsys = EqSystem.from_string("""HCO3- = H+ + CO3-2; 10**-10.3
+... H2CO3 = H+ + HCO3-; 10**-6.3
+... H2O = H+ + OH-; 10**-14/55.4
+... """)  # pKa1(H2CO3) = 6.3 (implicitly incl. CO2(aq)), pKa2=10.3 & pKw=14
+>>> arr, info, sane = eqsys.root(defaultdict(float, {'H2O': 55.4, 'HCO3-': 1e-2}))
+>>> conc = dict(zip(eqsys.substances, arr))
+>>> from math import log10
+>>> print("pH: %.2f" % -log10(conc['H+']))
+pH: 8.30
+```
+And for ammonia:
+```
+>>> from chempy import Equilibrium
+>>> from chempy.chemistry import Species
+>>> water_autop = Equilibrium({'H2O'}, {'H+', 'OH-'}, 10**-14)  # unit "molar" assumed
+>>> ammonia_prot = Equilibrium({'NH4+'}, {'NH3', 'H+'}, 10**-9.24)  # same here
+>>> substances = [Species.from_formula(f) for f in 'H2O OH- H+ NH3 NH4+'.split()]
+>>> eqsys = EqSystem([water_autop, ammonia_prot], substances)
+>>> print('\n'.join(map(str, eqsys.rxns)))  # "rxns" short for "reactions"
+H2O = H+ + OH-; 1e-14
+NH4+ = H+ + NH3; 5.75e-10
+>>> init_conc = defaultdict(float, {'H2O': 1, 'NH3': 0.1})
+>>> x, sol, sane = eqsys.root(init_conc)
+>>> assert sol['success'] and sane
+>>> print(', '.join('%.2g' % v for v in x))
+1, 0.0013, 7.6e-12, 0.099, 0.0013
 ```
 
