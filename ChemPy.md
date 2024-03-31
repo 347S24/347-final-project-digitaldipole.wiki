@@ -7,9 +7,9 @@ python3 -m pip install chempy
 python3 -m pip install --upgrade chempy
 ```
 
-## Usage
+# Usage
 
-### Parsing Chemical Formulas
+## Parsing Chemical Formulas
 * And by extension, working with substance imports
 
 ```
@@ -25,7 +25,9 @@ Fe(CN)_{6}^{3-}, Fe(CN)<sub>6</sub><sup>3-</sup>
 211.955
 ```
 
-### Stoichiometric balancing
+## Stoichiometric balancing
+
+### Basic Usage
 
 ```
 >>> from chempy import balance_stoichiometry
@@ -57,8 +59,53 @@ Fe(CN)_{6}^{3-}, Fe(CN)<sub>6</sub><sup>3-</sup>
 [{'eggs_6pack': 10, 'flour_bag': 2, 'milk_carton': 15}, {'pancake': 60}]
 ```
 
+### Balancing underdetermined systems
 
+```
+>>> pprint([dict(_) for _ in balance_stoichiometry({'C', 'O2'}, {'CO2', 'CO'})])  # doctest: +SKIP
+[{'C': x1 + 2, 'O2': x1 + 1}, {'CO': 2, 'CO2': x1}]
+```
+In the above example `x1` is a `Symbol` instance. If you wish to retrieve the solution with smallest nonzero integer coefficients, use `kwarg` `undetermined=None`:
+```
+>>> pprint([dict(_) for _ in balance_stoichiometry({'C', 'O2'}, {'CO2', 'CO'}, underdetermined=None)])
+[{'C': 3, 'O2': 2}, {'CO': 2, 'CO2': 1}]
+```
 
+## Balancing Reactions (e.g., Redox)
 
+```
+>>> from chempy import Equilibrium
+>>> from sympy import symbols
+>>> K1, K2, Kw = symbols('K1 K2 Kw')
+>>> e1 = Equilibrium({'MnO4-': 1, 'H+': 8, 'e-': 5}, {'Mn+2': 1, 'H2O': 4}, K1)
+>>> e2 = Equilibrium({'O2': 1, 'H2O': 2, 'e-': 4}, {'OH-': 4}, K2)
+>>> coeff = Equilibrium.eliminate([e1, e2], 'e-')
+>>> coeff
+[4, -5]
+>>> redox = e1*coeff[0] + e2*coeff[1]
+>>> print(redox)
+32 H+ + 4 MnO4- + 20 OH- = 26 H2O + 4 Mn+2 + 5 O2; K1**4/K2**5
+>>> autoprot = Equilibrium({'H2O': 1}, {'H+': 1, 'OH-': 1}, Kw)
+>>> n = redox.cancel(autoprot)
+>>> n
+20
+>>> redox2 = redox + n*autoprot
+>>> print(redox2)
+12 H+ + 4 MnO4- = 6 H2O + 4 Mn+2 + 5 O2; K1**4*Kw**20/K2**5
+```
 
+## Using Units
+The module `chempy.units` contains functions and objects for working with units, and can check unit consistency, as shown below:
+
+```
+>>> from chempy import Reaction
+>>> r = Reaction.from_string("H2O -> H+ + OH-; 1e-4/M/s")
+Traceback (most recent call last):
+...
+ValueError: Unable to convert between units of "1/M" and "dimensionless"
+>>> r = Reaction.from_string("H2O -> H+ + OH-; 1e-4/s")
+>>> from chempy.units import to_unitless, default_units as u
+>>> to_unitless(r.param, 1/u.minute)
+0.006
+```
 
