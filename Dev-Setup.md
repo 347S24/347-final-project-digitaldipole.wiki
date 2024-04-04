@@ -1,12 +1,18 @@
 ### Prerequisites
 1. Python 3.11.8 (On Windows, use the correct installer for your machine [here](https://www.python.org/downloads/release/python-3118/)
     - During install from the .exe, be sure to check the first 3 options before setup begins.
-    - I'm using this version globally for now, you could use `asdf` or another version manager to specify which python to use for this project if you do not wish to use 3.11.8 globally
+    - For Mac folks, I'm using this version globally for now, you could use `asdf` or another version manager to specify which python to use for this project if you do not wish to use 3.11.8 globally
 1. [postgreSQL v16](https://www.postgresql.org/download/windows/)
 1. [pgadmin4](https://www.pgadmin.org/download/pgadmin-4-windows/)
 1. For Windows folks:
     1. [Visual C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
 
+
+Windows pals: _Before continuing, ensure the right version of Python is set_: `where.exe python`
+  * if you see a version other than 3.11.8, you'll have to modify environment variables
+     1. Hit the windows key and search for "environment variables"
+     1. In the _User Variables_ section, double click the _Path_ option
+     1. IF you don't need/use your other version of Python, edit it and paste in the path to your Python 3.11.8 executable
 
 
 ## Getting it up and running
@@ -15,9 +21,7 @@
   1. If you have an SSH key configured with github, you should be able to do so with: `git@github.com:347S24/347-final-project-digitaldipole.git`
   1. Otherwise, you can do the VSCode GUI way w/ the HTTP option from the "Code" dropdown in the repository home
 
-_Before continuing, ensure the right version of Python is set_: `where.exe python`
-  * if you see anything other than 3.11.8
-There is no longer a preconfigured environment, so you'll have to set it up manually:
+1. There is no longer a preconfigured environment, so you'll have to set it up manually:
   1. 
 
 1. `cd` to dipole/frontend, then:
