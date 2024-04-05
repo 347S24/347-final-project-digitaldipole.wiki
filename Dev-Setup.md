@@ -1,4 +1,4 @@
-### Prerequisites
+## Prerequisites
 1. Python 3.11.8 (On Windows, use the correct installer for your machine [here](https://www.python.org/downloads/release/python-3118/)
     - During install from the .exe, be sure to check the first 3 options before setup begins.
     - For Mac folks, I'm using this version globally for now, you could use `asdf` or another version manager to specify which python to use for this project if you do not wish to use 3.11.8 globally
@@ -26,11 +26,11 @@ Windows pals: _Before continuing, ensure the right version of Python is set_: `w
 
 1. There is no longer a preconfigured environment, so you'll have to set it up manually:
   1. `cd` into the project's parent directory
-  2. `python -m venv chemenv`
+  1. `python -m venv chemenv`
 
 1. Activate the venv 
-  a. PSYCH - In order to activate the venv you'll probably need to modify your permissions: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned` 
-  a. Also the activation command is not the same as on linux/mac. If you've followed the above steps, and are in powershell in your project directory (not the parent), you should be running the `activate.ps1` script one level above in the venv's folder
+  1. PSYCH - In order to activate the venv you'll probably need to modify your permissions: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned` 
+  1. Also the activation command is not the same as on linux/mac. If you've followed the above steps, and are in powershell in your project directory (not the parent), you should be running the `activate.ps1` script one level above in the venv's folder
 
 1. Moment of truth
   1. From the project directory, run `pip install -r requirements/local.txt`
