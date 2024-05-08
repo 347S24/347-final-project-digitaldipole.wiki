@@ -32,10 +32,11 @@
 * [Aceternity](https://ui.aceternity.com/components) (needs tailwindcss. I tinkered with it, seems it would involve rescaffolding).
 * [Interactive Animated Icons (extension of fontawesome)](https://l-lin.github.io/font-awesome-animation/)
 * [Nerd Fonts](https://www.nerdfonts.com)
+* [Filter-repo](https://htmlpreview.github.io/?https://github.com/newren/git-filter-repo/blob/docs/html/git-filter-repo.html#FRESHCLONE)
 
 
 ### Markup
-* [MATHJAX - better than MathML?](https://www.mathjax.org)
+* [MATHJAX](https://www.mathjax.org)
 * [HTML Symbols/Entities/Character Codes](https://www.toptal.com/designers/htmlarrows/)
 
 
@@ -48,5 +49,5 @@
 ## Libraries
 * [Numpy](https://numpy.org/)
 * [Matplotlib](https://matplotlib.org)
-* Better yet, [Seaborn](https://seaborn.pydata.org) or [Plotly](https://plotly.com/python/) or [Bokeh](https://docs.bokeh.org/en/latest/) or [Datemelt](https://datamelt.org/features/)
+  * Better yet, [Seaborn](https://seaborn.pydata.org) or [Plotly](https://plotly.com/python/) or [Bokeh](https://docs.bokeh.org/en/latest/) or [Datemelt](https://datamelt.org/features/)
 * [SageMath](https://www.sagemath.org) (CAS?)
